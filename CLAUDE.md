@@ -10,11 +10,11 @@ no build step, no framework, no package.json. Push to `main` on
 - `style.css`: all styles. Theme tokens on `:root`, light overrides under `:root[data-theme="light"]`.
 - `theme.js`: loads in `<head>` before paint. Sets `data-theme` from localStorage `theme`,
   else from the system setting. Also follows `storage` events so the page and the demo iframe stay in sync.
-- `main.js` (deferred): Pintos card page-map art, stat counters (IntersectionObserver),
+- `main.js` (deferred): stat counters (IntersectionObserver),
   desktop side rail (ticks placed at each section's real offset), theme switch, report figure
   viewer (`.gallery`), click-to-zoom `<dialog class="zoom">` for `.photos img` and `.gallery img`.
 - `portrait.jpg`: hero photo.
-- `twong_resume_v5.1.pdf`: resume. Both "View Resume" buttons (hero + contact) open it in a new tab.
+- `twong_resume_v6_general.pdf`: resume. Both "View Resume" buttons (hero + contact) open it in a new tab.
 - `design-system/tyler-wong-portfolio/MASTER.md`: design source of truth (palette, type, motion, rules).
   Read it before any visual change.
 - `demos/`: self-contained live demos, one folder each. `demos/README.md` explains how to add one.
@@ -29,10 +29,10 @@ no build step, no framework, no package.json. Push to `main` on
   downscaled from the `.png` originals (which nothing uses now).
 
 ## Conventions
-- Cache-busting: CSS/JS links use `?v=N` (`index.html` uses `v=18` for `style.css`, `v=11` for `main.js`; the demos use `v=18` for `../../style.css` and `v=7` for
+- Cache-busting: CSS/JS links use `?v=N` (`index.html` uses `v=19` for `style.css`, `v=12` for `main.js`; the demos use `v=18` for `../../style.css` and `v=7` for
   `../../theme.js`). Bump N in every page that links a file you change.
 - Project cards are `<article class="card">` in the `.bento` grid. Width classes (`span3`, `wide`)
-  set the layout: flagship 6 / face detector demo + figure viewer 6 / password demo 6 / Pintos 3 + BOZOPAD 3 (two photos). Each card has its own inline SVG or CSS art.
+  set the layout: face detector demo + figure viewer 6 / password demo 6 / Pintos 3 + BOZOPAD 3 (two photos). Each card has its own inline SVG or photo art.
 - Every number in the HTML is already final. Animation only counts up to it, so the page reads right without JS.
 - New rail sections need a `<nav class="rail">` link whose `href` matches the section id.
 

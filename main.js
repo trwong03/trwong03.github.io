@@ -1,14 +1,5 @@
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// Pintos card art: resident pages filled, swapped pages dashed
-const pages = document.querySelector(".pages");
-for (let i = 0; i < 64; i++) {
-  const s = document.createElement("span");
-  if ((i * 7) % 11 < 3) s.className = "swap";
-  else if ((i * 5) % 9 < 4) s.className = "res";
-  pages.append(s);
-}
-
 // Counters count up once when reached. HTML already holds the final number,
 // so if the observer never fires the reader still sees the right value.
 if (!reduce) {

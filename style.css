@@ -157,10 +157,6 @@ svg.art .wire { fill: none; stroke: var(--accent-2); stroke-width: 2; stroke-das
 svg.art .rej { fill: none; stroke: var(--muted); stroke-dasharray: 3 4; }
 svg.art .grid { fill: none; stroke: var(--line); }
 svg.art .hit { fill: var(--accent-2); font-weight: 500; }
-.pages { display: grid; grid-template-columns: repeat(16, 1fr); gap: 4px; align-content: center; }
-.pages span { aspect-ratio: 1; border-radius: 3px; background: var(--surface-2); border: 1px solid var(--line); }
-.pages .res { background: color-mix(in oklab, var(--accent) 60%, var(--surface-2)); border-color: transparent; }
-.pages .swap { background: transparent; border: 1px dashed var(--accent-2); }
 /* BOZOPAD photos: two squares filling the card width, whole image shown */
 .photos { height: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .photos img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; }
